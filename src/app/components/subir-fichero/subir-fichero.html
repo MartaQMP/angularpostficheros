@@ -1,0 +1,9 @@
+<div id="div1">
+    <h1 id="titulo">Subir fichero</h1>
+    <hr />
+    <form #form="ngForm" style="width: 60%; margin: auto;">
+        <input type="file" class="form-control" name="fichero" #fichero />
+        <br/>
+        <button (click)="subirArchivo()" class="btn btn-info" style="width: 100%;">Subir archivo</button>
+    </form>
+</div>
